@@ -4,7 +4,7 @@ Quick start guide to get your Magic MCP Server up and running in minutes.
 
 ## Prerequisites
 
-- **Node.js** >= 18.0.0 ([Download](https://nodejs.org/))
+- **Node.js** >= 20.0.0 ([Download](https://nodejs.org/))
 - **npm** (comes with Node.js)
 - **21st.dev API Key** ([Get one here](https://21st.dev/magic))
 
