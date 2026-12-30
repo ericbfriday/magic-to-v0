@@ -46,7 +46,7 @@ Production-ready Model Context Protocol (MCP) server with Hono.js REST API and c
 ## Installation
 
 ### Prerequisites
-- Node.js >= 18.0.0
+- Node.js >= 20.0.0
 - npm or yarn
 - 21st.dev API key ([Get one here](https://21st.dev/magic))
 
